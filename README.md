@@ -10,3 +10,5 @@ The August 2026 file, which was used to test the program, is available at the fo
 https://www.mediafire.com/file/b1k8nrwgrd8hb53/T_ONTIME_REPORTING.csv/file
 
 I had to use a file-sharing service because of the upload limit, just be careful with ads.
+
+Once the program is ran, the user will be able to input single-digit commands via the terminal, navigate through menus, and request specific metric outputs.
